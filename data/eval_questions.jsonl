@@ -1,0 +1,16 @@
+{"question": "What boundary values should I test for an age field that accepts 18 to 60?", "expected_doc_id": "test_design_techniques"}
+{"question": "When should I use a decision table?", "expected_doc_id": "test_design_techniques"}
+{"question": "What is the difference between smoke and sanity testing?", "expected_doc_id": "testing_levels_and_types"}
+{"question": "Give an example of a bug with low severity but high priority", "expected_doc_id": "bug_lifecycle_and_reports"}
+{"question": "What should a good bug report contain?", "expected_doc_id": "bug_lifecycle_and_reports"}
+{"question": "Which status code should the API return if a required field is missing?", "expected_doc_id": "api_testing"}
+{"question": "Is the PUT method idempotent?", "expected_doc_id": "api_testing"}
+{"question": "How do I find users who have no orders with SQL?", "expected_doc_id": "sql_for_qa"}
+{"question": "What is the difference between WHERE and HAVING?", "expected_doc_id": "sql_for_qa"}
+{"question": "What does the INVEST acronym mean for user stories?", "expected_doc_id": "agile_scrum_for_qa"}
+{"question": "What are exit criteria in a test plan?", "expected_doc_id": "test_documentation"}
+{"question": "How can I check cookies and local storage in the browser?", "expected_doc_id": "web_testing_basics"}
+{"question": "What causes flaky automated tests?", "expected_doc_id": "test_automation_basics"}
+{"question": "What severity does JamiPay give when a payment fails for 5% of users?", "expected_doc_id": "jamipay_qa_handbook"}
+{"question": "Which test card number returns insufficient funds?", "expected_doc_id": "jamipay_qa_handbook"}
+{"question": "Какое покрытие юнит-тестами требует Definition of Done в JamiPay?", "expected_doc_id": "jamipay_qa_handbook"}
