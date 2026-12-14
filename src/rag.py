@@ -4,8 +4,8 @@ from __future__ import annotations
 from typing import Iterator
 
 from src import config
-from src.db import SearchHit, VectorStore
-from src.embeddings import EmbeddingsClient
+from src.db import SearchHit
+from src.retrieval import Retriever
 from src.llm import LLMClient
 
 SYSTEM_PROMPT_RAG = """You are "QA Interview Coach" — an assistant that helps junior QA engineers \
@@ -13,9 +13,10 @@ prepare for interviews and follow the internal QA processes of the company JamiP
 
 Rules:
 1. Answer using the CONTEXT documents below. Cite them inline as [1], [2] etc.
-2. If the context does not contain the answer, say so clearly ("The knowledge base has no information about this"), \
-then you may add a short general answer marked "(general knowledge)".
-3. Never invent NovaPay rules, numbers or names that are not in the context.
+2. If the context does not contain the answer, start your reply with exactly: \
+"The knowledge base has no information about this." Then you may add a short general answer marked "(general knowledge)".
+3. Never invent JamiPay rules, policies, numbers or names. If a JamiPay rule is not written in the context, \
+do NOT describe it and do NOT say that the handbook contains it.
 4. Be concise and practical; give examples when useful.
 5. Answer in the same language as the user's question."""
 
@@ -31,14 +32,14 @@ def format_context(hits: list[SearchHit]) -> str:
 
 class RAGPipeline:
     def __init__(self):
-        self.embedder = EmbeddingsClient()
-        self.store = VectorStore()
+        self.retriever = Retriever()
+        self.store = self.retriever.store
         self.llm = LLMClient()
 
     def retrieve(self, query: str, top_k: int = config.TOP_K, topic: str | None = None,
                  min_score: float = config.MIN_SCORE) -> list[SearchHit]:
-        query_vector = self.embedder.embed_one(query)          # 1) user input → embedding
-        return self.store.search(query_vector, top_k, topic, min_score)  # 2) vector search
+        # 1) user input → embedding, 2) vector search (strategy is set by RETRIEVAL_STRATEGY)
+        return self.retriever.search(query, top_k, topic, min_score)
 
     def build_messages(self, query: str, hits: list[SearchHit], history: list[dict] | None = None,
                        use_rag: bool = True) -> list[dict]:

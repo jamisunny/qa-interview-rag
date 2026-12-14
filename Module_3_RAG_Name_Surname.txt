@@ -1,3 +1,0 @@
-Email: your.name@epam.com
-Git repository: https://github.com/<your-login>/qa-interview-rag
-Video: <link to the video (YouTube unlisted / Google Drive / OneDrive with "anyone with the link can view")>

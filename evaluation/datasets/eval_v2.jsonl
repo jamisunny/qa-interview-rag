@@ -1,0 +1,78 @@
+{"id": "q001", "type": "exact", "lang": "en", "question": "What is boundary value analysis?", "expected": ["test_design_techniques::Boundary Value Analysis"], "key_facts": []}
+{"id": "q002", "type": "exact", "lang": "en", "question": "What is equivalence partitioning?", "expected": ["test_design_techniques::Equivalence Partitioning"], "key_facts": []}
+{"id": "q003", "type": "exact", "lang": "en", "question": "What is the difference between smoke and sanity testing?", "expected": ["testing_levels_and_types::Smoke, Sanity and Regression Testing"], "key_facts": []}
+{"id": "q004", "type": "exact", "lang": "en", "question": "What is the difference between severity and priority?", "expected": ["bug_lifecycle_and_reports::Severity vs Priority"], "key_facts": []}
+{"id": "q005", "type": "exact", "lang": "en", "question": "What does a good bug report contain?", "expected": ["bug_lifecycle_and_reports::Structure of a Good Bug Report"], "key_facts": []}
+{"id": "q006", "type": "exact", "lang": "en", "question": "What is the difference between WHERE and HAVING?", "expected": ["sql_for_qa::Aggregation: GROUP BY and HAVING"], "key_facts": []}
+{"id": "q007", "type": "exact", "lang": "en", "question": "What does HTTP status code 401 mean?", "expected": ["api_testing::HTTP Status Codes"], "key_facts": []}
+{"id": "q008", "type": "exact", "lang": "en", "question": "What is the Page Object Model?", "expected": ["test_automation_basics::Page Object Model"], "key_facts": []}
+{"id": "q009", "type": "exact", "lang": "en", "question": "What is a requirements traceability matrix?", "expected": ["test_documentation::Requirements Traceability Matrix"], "key_facts": []}
+{"id": "q010", "type": "exact", "lang": "en", "question": "What is the JamiPay severity policy?", "expected": ["jamipay_qa_handbook::JamiPay Severity Policy"], "key_facts": ["s1", "s2", "s3", "s4"]}
+{"id": "q011", "type": "exact", "lang": "en", "question": "What is the JamiPay Definition of Done?", "expected": ["jamipay_qa_handbook::JamiPay Definition of Done"], "key_facts": ["80%"]}
+{"id": "q012", "type": "exact", "lang": "en", "question": "What is the JamiPay release checklist?", "expected": ["jamipay_qa_handbook::Release Checklist"], "key_facts": ["98%", "jp-smoke-30"]}
+{"id": "q013", "type": "exact", "lang": "en", "question": "What is the test automation pyramid?", "expected": ["test_automation_basics::Test Automation Pyramid"], "key_facts": []}
+{"id": "q014", "type": "exact", "lang": "en", "question": "What are the Scrum roles and events?", "expected": ["agile_scrum_for_qa::Scrum Roles and Events"], "key_facts": []}
+{"id": "q015", "type": "paraphrase", "lang": "en", "question": "How do I test the edges of an allowed input range?", "expected": ["test_design_techniques::Boundary Value Analysis"], "key_facts": []}
+{"id": "q016", "type": "paraphrase", "lang": "en", "question": "How can I reduce the number of test cases by grouping inputs that the system handles the same way?", "expected": ["test_design_techniques::Equivalence Partitioning"], "key_facts": []}
+{"id": "q017", "type": "paraphrase", "lang": "en", "question": "Which quick check should I run on a new build to decide if it is worth testing further?", "expected": ["testing_levels_and_types::Smoke, Sanity and Regression Testing"], "key_facts": []}
+{"id": "q018", "type": "paraphrase", "lang": "en", "question": "Why does an automated test sometimes pass and sometimes fail without any code changes?", "expected": ["test_automation_basics::Flaky Tests"], "key_facts": []}
+{"id": "q019", "type": "paraphrase", "lang": "en", "question": "How should I organize UI test code so that a UI change requires updating only one place?", "expected": ["test_automation_basics::Page Object Model"], "key_facts": []}
+{"id": "q020", "type": "paraphrase", "lang": "en", "question": "How can I find customers who never placed an order using a database query?", "expected": ["sql_for_qa::JOIN Types"], "key_facts": []}
+{"id": "q021", "type": "paraphrase", "lang": "en", "question": "Which response code should the server send when a required field is missing in the request body?", "expected": ["api_testing::HTTP Status Codes"], "key_facts": []}
+{"id": "q022", "type": "paraphrase", "lang": "en", "question": "What should I do when a developer says he cannot reproduce my bug?", "expected": ["bug_lifecycle_and_reports::Common Interview Questions About Bugs"], "key_facts": []}
+{"id": "q023", "type": "paraphrase", "lang": "en", "question": "How quickly must JamiPay fix a bug where a payment fails for a small share of users, under one percent?", "expected": ["jamipay_qa_handbook::JamiPay Severity Policy"], "key_facts": ["s2", "2 working days|two working days"]}
+{"id": "q024", "type": "paraphrase", "lang": "en", "question": "What conditions must be met before a JamiPay user story can be considered finished?", "expected": ["jamipay_qa_handbook::JamiPay Definition of Done"], "key_facts": ["80%"]}
+{"id": "q025", "type": "paraphrase", "lang": "en", "question": "On which environment does JamiPay QA mainly test, and how often is it refreshed?", "expected": ["jamipay_qa_handbook::Environments and Test Data"], "key_facts": ["stage", "monday"]}
+{"id": "q026", "type": "paraphrase", "lang": "en", "question": "What has to happen before JamiPay can ship a new version to customers?", "expected": ["jamipay_qa_handbook::Release Checklist"], "key_facts": ["98%", "qa lead"]}
+{"id": "q027", "type": "paraphrase", "lang": "en", "question": "How do I test a system that behaves differently depending on what it is currently doing?", "expected": ["test_design_techniques::State Transition Testing"], "key_facts": []}
+{"id": "q028", "type": "paraphrase", "lang": "en", "question": "How can I cover combinations of many parameters without testing every single combination?", "expected": ["test_design_techniques::Pairwise Testing"], "key_facts": []}
+{"id": "q029", "type": "paraphrase", "lang": "en", "question": "What do we check when we test how well a system works rather than what it does?", "expected": ["testing_levels_and_types::Functional and Non-Functional Testing"], "key_facts": []}
+{"id": "q030", "type": "paraphrase", "lang": "en", "question": "What is the difference between a company-wide testing approach document and a document for one release?", "expected": ["test_documentation::Test Plan and Test Strategy"], "key_facts": []}
+{"id": "q031", "type": "russian", "lang": "ru", "question": "Что такое анализ граничных значений?", "expected": ["test_design_techniques::Boundary Value Analysis"], "key_facts": []}
+{"id": "q032", "type": "russian", "lang": "ru", "question": "Чем отличается smoke-тестирование от регрессионного?", "expected": ["testing_levels_and_types::Smoke, Sanity and Regression Testing"], "key_facts": []}
+{"id": "q033", "type": "russian", "lang": "ru", "question": "Как найти дубликаты email в таблице пользователей с помощью SQL?", "expected": ["sql_for_qa::Aggregation: GROUP BY and HAVING"], "key_facts": []}
+{"id": "q034", "type": "russian", "lang": "ru", "question": "Какой код ответа вернёт API, если пользователь не авторизован?", "expected": ["api_testing::HTTP Status Codes"], "key_facts": []}
+{"id": "q035", "type": "russian", "lang": "ru", "question": "Что такое нестабильные автотесты и почему они возникают?", "expected": ["test_automation_basics::Flaky Tests"], "key_facts": []}
+{"id": "q036", "type": "russian", "lang": "ru", "question": "Из каких частей состоит хороший баг-репорт?", "expected": ["bug_lifecycle_and_reports::Structure of a Good Bug Report"], "key_facts": []}
+{"id": "q037", "type": "russian", "lang": "ru", "question": "Какую серьёзность ставят в JamiPay, если платёж не проходит у 5% пользователей?", "expected": ["jamipay_qa_handbook::JamiPay Severity Policy"], "key_facts": ["s1", "4"]}
+{"id": "q038", "type": "russian", "lang": "ru", "question": "Какое покрытие юнит-тестами требует Definition of Done в JamiPay?", "expected": ["jamipay_qa_handbook::JamiPay Definition of Done"], "key_facts": ["80"]}
+{"id": "q039", "type": "russian", "lang": "ru", "question": "Какая тестовая карта в JamiPay возвращает ошибку «недостаточно средств»?", "expected": ["jamipay_qa_handbook::Environments and Test Data"], "key_facts": ["0002"]}
+{"id": "q040", "type": "russian", "lang": "ru", "question": "В какой день недели в JamiPay проходят релизы?", "expected": ["jamipay_qa_handbook::Release Checklist"], "key_facts": ["четверг|thursday"]}
+{"id": "q041", "type": "russian", "lang": "ru", "question": "Кто в JamiPay может остановить релиз, если найден баг S1?", "expected": ["jamipay_qa_handbook::Release Checklist"], "key_facts": ["qa"]}
+{"id": "q042", "type": "russian", "lang": "ru", "question": "Сколько QA-инженеров работает в команде JamiPay?", "expected": ["jamipay_qa_handbook::About JamiPay QA"], "key_facts": ["7"]}
+{"id": "q043", "type": "russian", "lang": "ru", "question": "Что такое Definition of Ready?", "expected": ["agile_scrum_for_qa::Definition of Ready and Definition of Done"], "key_facts": []}
+{"id": "q044", "type": "russian", "lang": "ru", "question": "Чем отличается тестирование методом чёрного ящика от белого?", "expected": ["testing_levels_and_types::Black-Box, White-Box and Grey-Box"], "key_facts": []}
+{"id": "q045", "type": "russian", "lang": "ru", "question": "Что нужно проверить в куках при тестировании веб-приложения?", "expected": ["web_testing_basics::Cookies, Sessions and Cache"], "key_facts": []}
+{"id": "q046", "type": "russian", "lang": "ru", "question": "Что такое критерии выхода из тестирования?", "expected": ["test_documentation::Entry and Exit Criteria"], "key_facts": []}
+{"id": "q047", "type": "keyword", "lang": "en", "question": "jamipay test card blocked", "expected": ["jamipay_qa_handbook::Environments and Test Data"], "key_facts": ["0005"]}
+{"id": "q048", "type": "keyword", "lang": "en", "question": "jamipay hotfix SLA", "expected": ["jamipay_qa_handbook::JamiPay Severity Policy"], "key_facts": ["4 hours|4 hour"]}
+{"id": "q049", "type": "keyword", "lang": "en", "question": "jamipay coverage requirement", "expected": ["jamipay_qa_handbook::JamiPay Definition of Done"], "key_facts": ["80%"]}
+{"id": "q050", "type": "keyword", "lang": "en", "question": "jamipay smoke checklist", "expected": ["jamipay_qa_handbook::Release Checklist"], "key_facts": ["jp-smoke-30"]}
+{"id": "q051", "type": "keyword", "lang": "en", "question": "jamipay bug tracker project", "expected": ["jamipay_qa_handbook::About JamiPay QA"], "key_facts": ["jpqa"]}
+{"id": "q052", "type": "keyword", "lang": "en", "question": "PUT idempotent", "expected": ["api_testing::REST and HTTP Methods"], "key_facts": []}
+{"id": "q053", "type": "keyword", "lang": "en", "question": "JWT parts", "expected": ["api_testing::Authentication"], "key_facts": []}
+{"id": "q054", "type": "keyword", "lang": "en", "question": "INVEST user story", "expected": ["agile_scrum_for_qa::User Stories and Acceptance Criteria"], "key_facts": []}
+{"id": "q055", "type": "keyword", "lang": "en", "question": "IDOR XSS check", "expected": ["web_testing_basics::Basic Web Security Checks"], "key_facts": []}
+{"id": "q056", "type": "keyword", "lang": "en", "question": "HAR file devtools", "expected": ["web_testing_basics::Browser DevTools for QA"], "key_facts": []}
+{"id": "q057", "type": "keyword", "lang": "en", "question": "WIP limits", "expected": ["agile_scrum_for_qa::Kanban"], "key_facts": []}
+{"id": "q058", "type": "keyword", "lang": "en", "question": "linters static analysis", "expected": ["testing_levels_and_types::Static and Dynamic Testing"], "key_facts": []}
+{"id": "q059", "type": "typo", "lang": "en", "question": "defenition of done jamipay", "expected": ["jamipay_qa_handbook::JamiPay Definition of Done"], "key_facts": ["80%"]}
+{"id": "q060", "type": "typo", "lang": "en", "question": "whats the sevirity for dubble charged payment at jamipay", "expected": ["jamipay_qa_handbook::JamiPay Severity Policy"], "key_facts": ["s1"]}
+{"id": "q061", "type": "typo", "lang": "en", "question": "boundry value analisys example", "expected": ["test_design_techniques::Boundary Value Analysis"], "key_facts": []}
+{"id": "q062", "type": "typo", "lang": "en", "question": "diference between left join and iner join", "expected": ["sql_for_qa::JOIN Types"], "key_facts": []}
+{"id": "q063", "type": "typo", "lang": "en", "question": "how to wright a good test case", "expected": ["test_documentation::Test Case"], "key_facts": []}
+{"id": "q064", "type": "typo", "lang": "en", "question": "jamipay relese day", "expected": ["jamipay_qa_handbook::Release Checklist"], "key_facts": ["thursday"]}
+{"id": "q065", "type": "typo", "lang": "en", "question": "what is pairwize testing", "expected": ["test_design_techniques::Pairwise Testing"], "key_facts": []}
+{"id": "q066", "type": "typo", "lang": "en", "question": "flakey tests reasons", "expected": ["test_automation_basics::Flaky Tests"], "key_facts": []}
+{"id": "q067", "type": "typo", "lang": "en", "question": "crossbrowser testing tools", "expected": ["web_testing_basics::Cross-Browser and Responsive Testing"], "key_facts": []}
+{"id": "q068", "type": "typo", "lang": "en", "question": "jamipay preprod regresion pass rate", "expected": ["jamipay_qa_handbook::Release Checklist"], "key_facts": ["98%"]}
+{"id": "q069", "type": "out_of_scope", "lang": "en", "question": "How do I configure a Kubernetes cluster?", "expected": [], "key_facts": []}
+{"id": "q070", "type": "out_of_scope", "lang": "en", "question": "What is the capital of Australia?", "expected": [], "key_facts": []}
+{"id": "q071", "type": "out_of_scope", "lang": "en", "question": "How many vacation days do JamiPay employees get per year?", "expected": [], "key_facts": []}
+{"id": "q072", "type": "out_of_scope", "lang": "en", "question": "What is the salary of a junior QA engineer at JamiPay?", "expected": [], "key_facts": []}
+{"id": "q073", "type": "out_of_scope", "lang": "en", "question": "How do I bake sourdough bread?", "expected": [], "key_facts": []}
+{"id": "q074", "type": "out_of_scope", "lang": "en", "question": "What is the JamiPay policy for remote work?", "expected": [], "key_facts": []}
+{"id": "q075", "type": "out_of_scope", "lang": "ru", "question": "Как настроить VPN на роутере?", "expected": [], "key_facts": []}
+{"id": "q076", "type": "out_of_scope", "lang": "en", "question": "Explain quantum entanglement in simple words.", "expected": [], "key_facts": []}
+{"id": "q077", "type": "out_of_scope", "lang": "en", "question": "Which mobile devices does JamiPay use for testing?", "expected": [], "key_facts": []}
+{"id": "q078", "type": "out_of_scope", "lang": "en", "question": "Which load testing tool does JamiPay use?", "expected": [], "key_facts": []}

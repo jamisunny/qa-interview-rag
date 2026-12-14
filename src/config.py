@@ -26,6 +26,13 @@ EMBEDDING_DIM = int(os.getenv("EMBEDDING_DIM", "1536"))
 
 DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://rag:rag@localhost:5432/ragdb")
 
+RETRIEVAL_STRATEGY = os.getenv("RETRIEVAL_STRATEGY", "vector").lower()
+# adaptive strategy: keep only chunks whose score is close to the best one (best - CONTEXT_GAP)
+CONTEXT_GAP = float(os.getenv("CONTEXT_GAP", "0.03"))
+# adaptive strategy, iteration 2: if even the best chunk is less similar than this, send NO context
+# (the question is probably outside the knowledge base). 0 = switched off
+RELEVANCE_THRESHOLD = float(os.getenv("RELEVANCE_THRESHOLD", "0"))
+
 TOP_K = int(os.getenv("TOP_K", "4"))
 MIN_SCORE = float(os.getenv("MIN_SCORE", "0.25"))
 

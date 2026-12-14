@@ -1,0 +1,2914 @@
+{
+  "name": "iter1",
+  "strategy": "adaptive",
+  "timestamp": "2026-12-14 15:10",
+  "embedding_model": "gemini-embedding-001",
+  "chat_model": "llama3.2",
+  "chat_provider": "ollama",
+  "dataset": "eval_v2.jsonl",
+  "top_k": 4,
+  "gap": 0.05,
+  "retrieval": {
+    "overall": {
+      "n": 68,
+      "hit@1": 0.9264705882352942,
+      "hit@3": 0.9852941176470589,
+      "hit@5": 1.0,
+      "mrr@5": 0.9595588235294118,
+      "hit@1_ci95": [
+        0.8529411764705882,
+        0.9852941176470589
+      ],
+      "mrr@5_ci95": [
+        0.9191176470588235,
+        0.9926470588235294
+      ],
+      "context_precision": 0.8639705882352942,
+      "context_precision_ci95": [
+        0.8014705882352942,
+        0.9215686274509803
+      ],
+      "context_recall": 1.0,
+      "avg_context_chunks": 1.3676470588235294
+    },
+    "by_type": {
+      "exact": {
+        "n": 14,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@5": 1.0,
+        "hit@1_ci95": [
+          1.0,
+          1.0
+        ],
+        "mrr@5_ci95": [
+          1.0,
+          1.0
+        ],
+        "context_precision": 1.0,
+        "context_precision_ci95": [
+          1.0,
+          1.0
+        ],
+        "context_recall": 1.0,
+        "avg_context_chunks": 1.0
+      },
+      "paraphrase": {
+        "n": 16,
+        "hit@1": 0.9375,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@5": 0.96875,
+        "hit@1_ci95": [
+          0.8125,
+          1.0
+        ],
+        "mrr@5_ci95": [
+          0.90625,
+          1.0
+        ],
+        "context_precision": 0.8020833333333334,
+        "context_precision_ci95": [
+          0.6458333333333334,
+          0.9270833333333334
+        ],
+        "context_recall": 1.0,
+        "avg_context_chunks": 1.625
+      },
+      "russian": {
+        "n": 16,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@5": 0.9375,
+        "hit@1_ci95": [
+          0.6875,
+          1.0
+        ],
+        "mrr@5_ci95": [
+          0.84375,
+          1.0
+        ],
+        "context_precision": 0.8645833333333334,
+        "context_precision_ci95": [
+          0.7395833333333334,
+          0.96875
+        ],
+        "context_recall": 1.0,
+        "avg_context_chunks": 1.3125
+      },
+      "keyword": {
+        "n": 12,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@5": 1.0,
+        "hit@1_ci95": [
+          1.0,
+          1.0
+        ],
+        "mrr@5_ci95": [
+          1.0,
+          1.0
+        ],
+        "context_precision": 0.8194444444444445,
+        "context_precision_ci95": [
+          0.6805555555555555,
+          0.9583333333333334
+        ],
+        "context_recall": 1.0,
+        "avg_context_chunks": 1.4166666666666667
+      },
+      "typo": {
+        "n": 10,
+        "hit@1": 0.8,
+        "hit@3": 0.9,
+        "hit@5": 1.0,
+        "mrr@5": 0.875,
+        "hit@1_ci95": [
+          0.5,
+          1.0
+        ],
+        "mrr@5_ci95": [
+          0.7,
+          1.0
+        ],
+        "context_precision": 0.825,
+        "context_precision_ci95": [
+          0.65,
+          0.95
+        ],
+        "context_recall": 1.0,
+        "avg_context_chunks": 1.5
+      }
+    },
+    "latency_p50_s": 0.048,
+    "latency_p95_s": 0.049
+  },
+  "retrieval_rows": [
+    {
+      "id": "q001",
+      "type": "exact",
+      "question": "What is boundary value analysis?",
+      "search_query": "What is boundary value analysis?",
+      "expected": [
+        "test_design_techniques::Boundary Value Analysis"
+      ],
+      "top_keys": [
+        "test_design_techniques::Boundary Value Analysis",
+        "test_design_techniques::Equivalence Partitioning",
+        "test_design_techniques::State Transition Testing",
+        "test_design_techniques::Pairwise Testing",
+        "test_documentation::Entry and Exit Criteria"
+      ],
+      "top_scores": [
+        0.7873,
+        0.6421,
+        0.5838,
+        0.5804,
+        0.5693
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "test_design_techniques::Boundary Value Analysis"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q002",
+      "type": "exact",
+      "question": "What is equivalence partitioning?",
+      "search_query": "What is equivalence partitioning?",
+      "expected": [
+        "test_design_techniques::Equivalence Partitioning"
+      ],
+      "top_keys": [
+        "test_design_techniques::Equivalence Partitioning",
+        "test_design_techniques::Boundary Value Analysis",
+        "test_design_techniques::Pairwise Testing",
+        "test_design_techniques::Decision Table Testing",
+        "test_design_techniques::State Transition Testing"
+      ],
+      "top_scores": [
+        0.8055,
+        0.6555,
+        0.6419,
+        0.6005,
+        0.5947
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "test_design_techniques::Equivalence Partitioning"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q003",
+      "type": "exact",
+      "question": "What is the difference between smoke and sanity testing?",
+      "search_query": "What is the difference between smoke and sanity testing?",
+      "expected": [
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing"
+      ],
+      "top_keys": [
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing",
+        "test_automation_basics::What to Automate",
+        "test_documentation::Entry and Exit Criteria",
+        "testing_levels_and_types::Static and Dynamic Testing",
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box"
+      ],
+      "top_scores": [
+        0.8122,
+        0.6309,
+        0.6277,
+        0.6262,
+        0.6228
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q004",
+      "type": "exact",
+      "question": "What is the difference between severity and priority?",
+      "search_query": "What is the difference between severity and priority?",
+      "expected": [
+        "bug_lifecycle_and_reports::Severity vs Priority"
+      ],
+      "top_keys": [
+        "bug_lifecycle_and_reports::Severity vs Priority",
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "bug_lifecycle_and_reports::Structure of a Good Bug Report",
+        "test_documentation::Test Plan and Test Strategy",
+        "testing_levels_and_types::Functional and Non-Functional Testing"
+      ],
+      "top_scores": [
+        0.7663,
+        0.6278,
+        0.575,
+        0.5719,
+        0.5553
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "bug_lifecycle_and_reports::Severity vs Priority"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q005",
+      "type": "exact",
+      "question": "What does a good bug report contain?",
+      "search_query": "What does a good bug report contain?",
+      "expected": [
+        "bug_lifecycle_and_reports::Structure of a Good Bug Report"
+      ],
+      "top_keys": [
+        "bug_lifecycle_and_reports::Structure of a Good Bug Report",
+        "bug_lifecycle_and_reports::Bug Life Cycle",
+        "bug_lifecycle_and_reports::Common Interview Questions About Bugs",
+        "bug_lifecycle_and_reports::Severity vs Priority",
+        "test_documentation::Test Case"
+      ],
+      "top_scores": [
+        0.7663,
+        0.6735,
+        0.6681,
+        0.64,
+        0.6084
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "bug_lifecycle_and_reports::Structure of a Good Bug Report"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q006",
+      "type": "exact",
+      "question": "What is the difference between WHERE and HAVING?",
+      "search_query": "What is the difference between WHERE and HAVING?",
+      "expected": [
+        "sql_for_qa::Aggregation: GROUP BY and HAVING"
+      ],
+      "top_keys": [
+        "sql_for_qa::Aggregation: GROUP BY and HAVING",
+        "sql_for_qa::Basic Queries",
+        "sql_for_qa::Data Modification and Safety",
+        "sql_for_qa::JOIN Types",
+        "sql_for_qa::Why QA Needs SQL"
+      ],
+      "top_scores": [
+        0.7397,
+        0.5544,
+        0.5486,
+        0.527,
+        0.5103
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "sql_for_qa::Aggregation: GROUP BY and HAVING"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q007",
+      "type": "exact",
+      "question": "What does HTTP status code 401 mean?",
+      "search_query": "What does HTTP status code 401 mean?",
+      "expected": [
+        "api_testing::HTTP Status Codes"
+      ],
+      "top_keys": [
+        "api_testing::HTTP Status Codes",
+        "api_testing::Authentication",
+        "api_testing::REST and HTTP Methods",
+        "web_testing_basics::Client-Server Architecture",
+        "api_testing::What to Check in an API Test"
+      ],
+      "top_scores": [
+        0.6547,
+        0.5523,
+        0.5328,
+        0.5276,
+        0.5272
+      ],
+      "rank": 1,
+      "latency_s": 0.05,
+      "context_keys": [
+        "api_testing::HTTP Status Codes"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q008",
+      "type": "exact",
+      "question": "What is the Page Object Model?",
+      "search_query": "What is the Page Object Model?",
+      "expected": [
+        "test_automation_basics::Page Object Model"
+      ],
+      "top_keys": [
+        "test_automation_basics::Page Object Model",
+        "test_automation_basics::Test Automation Pyramid",
+        "test_design_techniques::State Transition Testing",
+        "web_testing_basics::Client-Server Architecture",
+        "test_automation_basics::UI Automation Tools"
+      ],
+      "top_scores": [
+        0.788,
+        0.5469,
+        0.5369,
+        0.5346,
+        0.5339
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "test_automation_basics::Page Object Model"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q009",
+      "type": "exact",
+      "question": "What is a requirements traceability matrix?",
+      "search_query": "What is a requirements traceability matrix?",
+      "expected": [
+        "test_documentation::Requirements Traceability Matrix"
+      ],
+      "top_keys": [
+        "test_documentation::Requirements Traceability Matrix",
+        "agile_scrum_for_qa::User Stories and Acceptance Criteria",
+        "test_design_techniques::Decision Table Testing",
+        "test_documentation::Test Case",
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done"
+      ],
+      "top_scores": [
+        0.8122,
+        0.5535,
+        0.5497,
+        0.5497,
+        0.547
+      ],
+      "rank": 1,
+      "latency_s": 0.044,
+      "context_keys": [
+        "test_documentation::Requirements Traceability Matrix"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q010",
+      "type": "exact",
+      "question": "What is the JamiPay severity policy?",
+      "search_query": "What is the JamiPay severity policy?",
+      "expected": [
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Release Checklist",
+        "bug_lifecycle_and_reports::Severity vs Priority"
+      ],
+      "top_scores": [
+        0.7772,
+        0.6579,
+        0.6148,
+        0.6075,
+        0.6041
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q011",
+      "type": "exact",
+      "question": "What is the JamiPay Definition of Done?",
+      "search_query": "What is the JamiPay Definition of Done?",
+      "expected": [
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::Environments and Test Data"
+      ],
+      "top_scores": [
+        0.7543,
+        0.674,
+        0.6228,
+        0.622,
+        0.6054
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q012",
+      "type": "exact",
+      "question": "What is the JamiPay release checklist?",
+      "search_query": "What is the JamiPay release checklist?",
+      "expected": [
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_scores": [
+        0.7696,
+        0.6936,
+        0.6773,
+        0.6512,
+        0.617
+      ],
+      "rank": 1,
+      "latency_s": 0.044,
+      "context_keys": [
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q013",
+      "type": "exact",
+      "question": "What is the test automation pyramid?",
+      "search_query": "What is the test automation pyramid?",
+      "expected": [
+        "test_automation_basics::Test Automation Pyramid"
+      ],
+      "top_keys": [
+        "test_automation_basics::Test Automation Pyramid",
+        "testing_levels_and_types::Testing Levels",
+        "test_automation_basics::What to Automate",
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing",
+        "test_automation_basics::Automation in CI/CD"
+      ],
+      "top_scores": [
+        0.8075,
+        0.6639,
+        0.6522,
+        0.6506,
+        0.639
+      ],
+      "rank": 1,
+      "latency_s": 0.044,
+      "context_keys": [
+        "test_automation_basics::Test Automation Pyramid"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q014",
+      "type": "exact",
+      "question": "What are the Scrum roles and events?",
+      "search_query": "What are the Scrum roles and events?",
+      "expected": [
+        "agile_scrum_for_qa::Scrum Roles and Events"
+      ],
+      "top_keys": [
+        "agile_scrum_for_qa::Scrum Roles and Events",
+        "agile_scrum_for_qa::QA in a Scrum Team",
+        "agile_scrum_for_qa::User Stories and Acceptance Criteria",
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done",
+        "agile_scrum_for_qa::Kanban"
+      ],
+      "top_scores": [
+        0.8171,
+        0.6163,
+        0.5962,
+        0.5895,
+        0.5703
+      ],
+      "rank": 1,
+      "latency_s": 0.044,
+      "context_keys": [
+        "agile_scrum_for_qa::Scrum Roles and Events"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q015",
+      "type": "paraphrase",
+      "question": "How do I test the edges of an allowed input range?",
+      "search_query": "How do I test the edges of an allowed input range?",
+      "expected": [
+        "test_design_techniques::Boundary Value Analysis"
+      ],
+      "top_keys": [
+        "test_design_techniques::Boundary Value Analysis",
+        "test_design_techniques::Equivalence Partitioning",
+        "test_documentation::Entry and Exit Criteria",
+        "test_design_techniques::Experience-Based Techniques",
+        "test_design_techniques::State Transition Testing"
+      ],
+      "top_scores": [
+        0.7066,
+        0.6607,
+        0.5841,
+        0.5808,
+        0.5751
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "test_design_techniques::Boundary Value Analysis",
+        "test_design_techniques::Equivalence Partitioning"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q016",
+      "type": "paraphrase",
+      "question": "How can I reduce the number of test cases by grouping inputs that the system handles the same way?",
+      "search_query": "How can I reduce the number of test cases by grouping inputs that the system handles the same way?",
+      "expected": [
+        "test_design_techniques::Equivalence Partitioning"
+      ],
+      "top_keys": [
+        "test_design_techniques::Equivalence Partitioning",
+        "test_design_techniques::Pairwise Testing",
+        "test_design_techniques::Decision Table Testing",
+        "test_design_techniques::Boundary Value Analysis",
+        "test_design_techniques::Experience-Based Techniques"
+      ],
+      "top_scores": [
+        0.7623,
+        0.6667,
+        0.6494,
+        0.6383,
+        0.6165
+      ],
+      "rank": 1,
+      "latency_s": 0.044,
+      "context_keys": [
+        "test_design_techniques::Equivalence Partitioning"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q017",
+      "type": "paraphrase",
+      "question": "Which quick check should I run on a new build to decide if it is worth testing further?",
+      "search_query": "Which quick check should I run on a new build to decide if it is worth testing further?",
+      "expected": [
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing"
+      ],
+      "top_keys": [
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing",
+        "test_automation_basics::What to Automate",
+        "testing_levels_and_types::Static and Dynamic Testing",
+        "api_testing::What to Check in an API Test",
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_scores": [
+        0.621,
+        0.5863,
+        0.5724,
+        0.5711,
+        0.5702
+      ],
+      "rank": 1,
+      "latency_s": 0.043,
+      "context_keys": [
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing",
+        "test_automation_basics::What to Automate",
+        "testing_levels_and_types::Static and Dynamic Testing",
+        "api_testing::What to Check in an API Test"
+      ],
+      "context_precision": 0.25,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q018",
+      "type": "paraphrase",
+      "question": "Why does an automated test sometimes pass and sometimes fail without any code changes?",
+      "search_query": "Why does an automated test sometimes pass and sometimes fail without any code changes?",
+      "expected": [
+        "test_automation_basics::Flaky Tests"
+      ],
+      "top_keys": [
+        "test_automation_basics::Flaky Tests",
+        "test_automation_basics::What to Automate",
+        "test_automation_basics::Automation in CI/CD",
+        "test_automation_basics::Test Automation Pyramid",
+        "bug_lifecycle_and_reports::Common Interview Questions About Bugs"
+      ],
+      "top_scores": [
+        0.7449,
+        0.6481,
+        0.6122,
+        0.599,
+        0.5928
+      ],
+      "rank": 1,
+      "latency_s": 0.045,
+      "context_keys": [
+        "test_automation_basics::Flaky Tests"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q019",
+      "type": "paraphrase",
+      "question": "How should I organize UI test code so that a UI change requires updating only one place?",
+      "search_query": "How should I organize UI test code so that a UI change requires updating only one place?",
+      "expected": [
+        "test_automation_basics::Page Object Model"
+      ],
+      "top_keys": [
+        "test_automation_basics::Page Object Model",
+        "test_automation_basics::Test Automation Pyramid",
+        "test_automation_basics::UI Automation Tools",
+        "test_automation_basics::What to Automate",
+        "test_automation_basics::Flaky Tests"
+      ],
+      "top_scores": [
+        0.7261,
+        0.6482,
+        0.6462,
+        0.633,
+        0.6126
+      ],
+      "rank": 1,
+      "latency_s": 0.044,
+      "context_keys": [
+        "test_automation_basics::Page Object Model"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q020",
+      "type": "paraphrase",
+      "question": "How can I find customers who never placed an order using a database query?",
+      "search_query": "How can I find customers who never placed an order using a database query?",
+      "expected": [
+        "sql_for_qa::JOIN Types"
+      ],
+      "top_keys": [
+        "sql_for_qa::JOIN Types",
+        "sql_for_qa::Basic Queries",
+        "sql_for_qa::Aggregation: GROUP BY and HAVING",
+        "sql_for_qa::Why QA Needs SQL",
+        "sql_for_qa::Data Modification and Safety"
+      ],
+      "top_scores": [
+        0.6007,
+        0.5949,
+        0.5753,
+        0.553,
+        0.5234
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "sql_for_qa::JOIN Types",
+        "sql_for_qa::Basic Queries",
+        "sql_for_qa::Aggregation: GROUP BY and HAVING",
+        "sql_for_qa::Why QA Needs SQL"
+      ],
+      "context_precision": 0.25,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q021",
+      "type": "paraphrase",
+      "question": "Which response code should the server send when a required field is missing in the request body?",
+      "search_query": "Which response code should the server send when a required field is missing in the request body?",
+      "expected": [
+        "api_testing::HTTP Status Codes"
+      ],
+      "top_keys": [
+        "api_testing::HTTP Status Codes",
+        "api_testing::What to Check in an API Test",
+        "web_testing_basics::Client-Server Architecture",
+        "api_testing::REST and HTTP Methods",
+        "test_design_techniques::Boundary Value Analysis"
+      ],
+      "top_scores": [
+        0.6888,
+        0.6116,
+        0.5735,
+        0.5659,
+        0.5369
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "api_testing::HTTP Status Codes"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q022",
+      "type": "paraphrase",
+      "question": "What should I do when a developer says he cannot reproduce my bug?",
+      "search_query": "What should I do when a developer says he cannot reproduce my bug?",
+      "expected": [
+        "bug_lifecycle_and_reports::Common Interview Questions About Bugs"
+      ],
+      "top_keys": [
+        "bug_lifecycle_and_reports::Common Interview Questions About Bugs",
+        "bug_lifecycle_and_reports::Bug Life Cycle",
+        "bug_lifecycle_and_reports::Structure of a Good Bug Report",
+        "bug_lifecycle_and_reports::Severity vs Priority",
+        "web_testing_basics::Client-Server Architecture"
+      ],
+      "top_scores": [
+        0.7155,
+        0.6479,
+        0.6301,
+        0.58,
+        0.5608
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "bug_lifecycle_and_reports::Common Interview Questions About Bugs"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q023",
+      "type": "paraphrase",
+      "question": "How quickly must JamiPay fix a bug where a payment fails for a small share of users, under one percent?",
+      "search_query": "How quickly must JamiPay fix a bug where a payment fails for a small share of users, under one percent?",
+      "expected": [
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "bug_lifecycle_and_reports::Common Interview Questions About Bugs"
+      ],
+      "top_scores": [
+        0.7448,
+        0.6828,
+        0.6352,
+        0.6182,
+        0.6077
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q024",
+      "type": "paraphrase",
+      "question": "What conditions must be met before a JamiPay user story can be considered finished?",
+      "search_query": "What conditions must be met before a JamiPay user story can be considered finished?",
+      "expected": [
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_scores": [
+        0.7917,
+        0.6981,
+        0.6714,
+        0.6446,
+        0.6388
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q025",
+      "type": "paraphrase",
+      "question": "On which environment does JamiPay QA mainly test, and how often is it refreshed?",
+      "search_query": "On which environment does JamiPay QA mainly test, and how often is it refreshed?",
+      "expected": [
+        "jamipay_qa_handbook::Environments and Test Data"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_scores": [
+        0.7572,
+        0.7558,
+        0.6724,
+        0.6717,
+        0.6212
+      ],
+      "rank": 1,
+      "latency_s": 0.045,
+      "context_keys": [
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::About JamiPay QA"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q026",
+      "type": "paraphrase",
+      "question": "What has to happen before JamiPay can ship a new version to customers?",
+      "search_query": "What has to happen before JamiPay can ship a new version to customers?",
+      "expected": [
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_scores": [
+        0.7123,
+        0.6763,
+        0.6739,
+        0.6459,
+        0.6184
+      ],
+      "rank": 2,
+      "latency_s": 0.047,
+      "context_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q027",
+      "type": "paraphrase",
+      "question": "How do I test a system that behaves differently depending on what it is currently doing?",
+      "search_query": "How do I test a system that behaves differently depending on what it is currently doing?",
+      "expected": [
+        "test_design_techniques::State Transition Testing"
+      ],
+      "top_keys": [
+        "test_design_techniques::State Transition Testing",
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box",
+        "testing_levels_and_types::Testing Levels",
+        "test_automation_basics::What to Automate",
+        "test_automation_basics::Flaky Tests"
+      ],
+      "top_scores": [
+        0.6886,
+        0.6168,
+        0.5948,
+        0.5918,
+        0.5841
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "test_design_techniques::State Transition Testing"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q028",
+      "type": "paraphrase",
+      "question": "How can I cover combinations of many parameters without testing every single combination?",
+      "search_query": "How can I cover combinations of many parameters without testing every single combination?",
+      "expected": [
+        "test_design_techniques::Pairwise Testing"
+      ],
+      "top_keys": [
+        "test_design_techniques::Pairwise Testing",
+        "test_design_techniques::Decision Table Testing",
+        "test_design_techniques::Equivalence Partitioning",
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box",
+        "test_design_techniques::Boundary Value Analysis"
+      ],
+      "top_scores": [
+        0.7398,
+        0.6549,
+        0.6364,
+        0.6237,
+        0.6204
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "test_design_techniques::Pairwise Testing"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q029",
+      "type": "paraphrase",
+      "question": "What do we check when we test how well a system works rather than what it does?",
+      "search_query": "What do we check when we test how well a system works rather than what it does?",
+      "expected": [
+        "testing_levels_and_types::Functional and Non-Functional Testing"
+      ],
+      "top_keys": [
+        "testing_levels_and_types::Functional and Non-Functional Testing",
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box",
+        "testing_levels_and_types::Testing Levels",
+        "api_testing::What to Check in an API Test",
+        "testing_levels_and_types::Static and Dynamic Testing"
+      ],
+      "top_scores": [
+        0.7344,
+        0.609,
+        0.6049,
+        0.6,
+        0.5832
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "testing_levels_and_types::Functional and Non-Functional Testing"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q030",
+      "type": "paraphrase",
+      "question": "What is the difference between a company-wide testing approach document and a document for one release?",
+      "search_query": "What is the difference between a company-wide testing approach document and a document for one release?",
+      "expected": [
+        "test_documentation::Test Plan and Test Strategy"
+      ],
+      "top_keys": [
+        "test_documentation::Test Plan and Test Strategy",
+        "test_documentation::Entry and Exit Criteria",
+        "testing_levels_and_types::Testing Levels",
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing",
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_scores": [
+        0.7941,
+        0.6569,
+        0.6448,
+        0.6232,
+        0.6231
+      ],
+      "rank": 1,
+      "latency_s": 0.045,
+      "context_keys": [
+        "test_documentation::Test Plan and Test Strategy"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q031",
+      "type": "russian",
+      "question": "Что такое анализ граничных значений?",
+      "search_query": "Что такое анализ граничных значений?",
+      "expected": [
+        "test_design_techniques::Boundary Value Analysis"
+      ],
+      "top_keys": [
+        "test_design_techniques::Boundary Value Analysis",
+        "test_design_techniques::Equivalence Partitioning",
+        "test_design_techniques::State Transition Testing",
+        "test_documentation::Entry and Exit Criteria",
+        "api_testing::What to Check in an API Test"
+      ],
+      "top_scores": [
+        0.6877,
+        0.6024,
+        0.5611,
+        0.5535,
+        0.5364
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "test_design_techniques::Boundary Value Analysis"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q032",
+      "type": "russian",
+      "question": "Чем отличается smoke-тестирование от регрессионного?",
+      "search_query": "Чем отличается smoke-тестирование от регрессионного?",
+      "expected": [
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing"
+      ],
+      "top_keys": [
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing",
+        "test_automation_basics::What to Automate",
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box",
+        "jamipay_qa_handbook::Release Checklist",
+        "testing_levels_and_types::Testing Levels"
+      ],
+      "top_scores": [
+        0.8005,
+        0.6945,
+        0.6331,
+        0.6229,
+        0.6211
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q033",
+      "type": "russian",
+      "question": "Как найти дубликаты email в таблице пользователей с помощью SQL?",
+      "search_query": "Как найти дубликаты email в таблице пользователей с помощью SQL?",
+      "expected": [
+        "sql_for_qa::Aggregation: GROUP BY and HAVING"
+      ],
+      "top_keys": [
+        "sql_for_qa::Aggregation: GROUP BY and HAVING",
+        "sql_for_qa::Basic Queries",
+        "sql_for_qa::Why QA Needs SQL",
+        "sql_for_qa::JOIN Types",
+        "sql_for_qa::Data Modification and Safety"
+      ],
+      "top_scores": [
+        0.6752,
+        0.6318,
+        0.5835,
+        0.558,
+        0.5479
+      ],
+      "rank": 1,
+      "latency_s": 0.053,
+      "context_keys": [
+        "sql_for_qa::Aggregation: GROUP BY and HAVING",
+        "sql_for_qa::Basic Queries"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q034",
+      "type": "russian",
+      "question": "Какой код ответа вернёт API, если пользователь не авторизован?",
+      "search_query": "Какой код ответа вернёт API, если пользователь не авторизован?",
+      "expected": [
+        "api_testing::HTTP Status Codes"
+      ],
+      "top_keys": [
+        "api_testing::HTTP Status Codes",
+        "api_testing::Authentication",
+        "api_testing::What to Check in an API Test",
+        "api_testing::REST and HTTP Methods",
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_scores": [
+        0.6469,
+        0.5881,
+        0.5806,
+        0.4985,
+        0.4977
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "api_testing::HTTP Status Codes"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q035",
+      "type": "russian",
+      "question": "Что такое нестабильные автотесты и почему они возникают?",
+      "search_query": "Что такое нестабильные автотесты и почему они возникают?",
+      "expected": [
+        "test_automation_basics::Flaky Tests"
+      ],
+      "top_keys": [
+        "test_automation_basics::Flaky Tests",
+        "test_automation_basics::What to Automate",
+        "test_automation_basics::Automation in CI/CD",
+        "test_automation_basics::Test Automation Pyramid",
+        "test_automation_basics::Page Object Model"
+      ],
+      "top_scores": [
+        0.7741,
+        0.6767,
+        0.6199,
+        0.6025,
+        0.6004
+      ],
+      "rank": 1,
+      "latency_s": 0.046,
+      "context_keys": [
+        "test_automation_basics::Flaky Tests"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q036",
+      "type": "russian",
+      "question": "Из каких частей состоит хороший баг-репорт?",
+      "search_query": "Из каких частей состоит хороший баг-репорт?",
+      "expected": [
+        "bug_lifecycle_and_reports::Structure of a Good Bug Report"
+      ],
+      "top_keys": [
+        "bug_lifecycle_and_reports::Structure of a Good Bug Report",
+        "bug_lifecycle_and_reports::Bug Life Cycle",
+        "bug_lifecycle_and_reports::Common Interview Questions About Bugs",
+        "bug_lifecycle_and_reports::Severity vs Priority",
+        "test_documentation::Test Case"
+      ],
+      "top_scores": [
+        0.8034,
+        0.6901,
+        0.6883,
+        0.6614,
+        0.6274
+      ],
+      "rank": 1,
+      "latency_s": 0.045,
+      "context_keys": [
+        "bug_lifecycle_and_reports::Structure of a Good Bug Report"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q037",
+      "type": "russian",
+      "question": "Какую серьёзность ставят в JamiPay, если платёж не проходит у 5% пользователей?",
+      "search_query": "Какую серьёзность ставят в JamiPay, если платёж не проходит у 5% пользователей?",
+      "expected": [
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_scores": [
+        0.6886,
+        0.6434,
+        0.5984,
+        0.5956,
+        0.5828
+      ],
+      "rank": 1,
+      "latency_s": 0.046,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::About JamiPay QA"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q038",
+      "type": "russian",
+      "question": "Какое покрытие юнит-тестами требует Definition of Done в JamiPay?",
+      "search_query": "Какое покрытие юнит-тестами требует Definition of Done в JamiPay?",
+      "expected": [
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::Release Checklist",
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done"
+      ],
+      "top_scores": [
+        0.8061,
+        0.7025,
+        0.6538,
+        0.6498,
+        0.6459
+      ],
+      "rank": 1,
+      "latency_s": 0.049,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q039",
+      "type": "russian",
+      "question": "Какая тестовая карта в JamiPay возвращает ошибку «недостаточно средств»?",
+      "search_query": "Какая тестовая карта в JamiPay возвращает ошибку «недостаточно средств»?",
+      "expected": [
+        "jamipay_qa_handbook::Environments and Test Data"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_scores": [
+        0.6928,
+        0.6422,
+        0.593,
+        0.5746,
+        0.5466
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "jamipay_qa_handbook::Environments and Test Data"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q040",
+      "type": "russian",
+      "question": "В какой день недели в JamiPay проходят релизы?",
+      "search_query": "В какой день недели в JamiPay проходят релизы?",
+      "expected": [
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "top_scores": [
+        0.6707,
+        0.6674,
+        0.6076,
+        0.6048,
+        0.5966
+      ],
+      "rank": 2,
+      "latency_s": 0.047,
+      "context_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q041",
+      "type": "russian",
+      "question": "Кто в JamiPay может остановить релиз, если найден баг S1?",
+      "search_query": "Кто в JamiPay может остановить релиз, если найден баг S1?",
+      "expected": [
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Environments and Test Data"
+      ],
+      "top_scores": [
+        0.7453,
+        0.7417,
+        0.6957,
+        0.6672,
+        0.6262
+      ],
+      "rank": 2,
+      "latency_s": 0.047,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::About JamiPay QA"
+      ],
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q042",
+      "type": "russian",
+      "question": "Сколько QA-инженеров работает в команде JamiPay?",
+      "search_query": "Сколько QA-инженеров работает в команде JamiPay?",
+      "expected": [
+        "jamipay_qa_handbook::About JamiPay QA"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_scores": [
+        0.818,
+        0.6829,
+        0.6718,
+        0.6616,
+        0.65
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "jamipay_qa_handbook::About JamiPay QA"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q043",
+      "type": "russian",
+      "question": "Что такое Definition of Ready?",
+      "search_query": "Что такое Definition of Ready?",
+      "expected": [
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done"
+      ],
+      "top_keys": [
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "test_documentation::Entry and Exit Criteria",
+        "jamipay_qa_handbook::Release Checklist",
+        "agile_scrum_for_qa::Kanban"
+      ],
+      "top_scores": [
+        0.7814,
+        0.6593,
+        0.5974,
+        0.5681,
+        0.5593
+      ],
+      "rank": 1,
+      "latency_s": 0.044,
+      "context_keys": [
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q044",
+      "type": "russian",
+      "question": "Чем отличается тестирование методом чёрного ящика от белого?",
+      "search_query": "Чем отличается тестирование методом чёрного ящика от белого?",
+      "expected": [
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box"
+      ],
+      "top_keys": [
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box",
+        "testing_levels_and_types::Functional and Non-Functional Testing",
+        "testing_levels_and_types::Testing Levels",
+        "testing_levels_and_types::Static and Dynamic Testing",
+        "test_design_techniques::State Transition Testing"
+      ],
+      "top_scores": [
+        0.7533,
+        0.612,
+        0.6086,
+        0.5958,
+        0.5932
+      ],
+      "rank": 1,
+      "latency_s": 0.049,
+      "context_keys": [
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q045",
+      "type": "russian",
+      "question": "Что нужно проверить в куках при тестировании веб-приложения?",
+      "search_query": "Что нужно проверить в куках при тестировании веб-приложения?",
+      "expected": [
+        "web_testing_basics::Cookies, Sessions and Cache"
+      ],
+      "top_keys": [
+        "web_testing_basics::Cookies, Sessions and Cache",
+        "web_testing_basics::Basic Web Security Checks",
+        "web_testing_basics::Browser DevTools for QA",
+        "api_testing::What to Check in an API Test",
+        "web_testing_basics::Client-Server Architecture"
+      ],
+      "top_scores": [
+        0.7811,
+        0.6976,
+        0.6961,
+        0.6715,
+        0.6599
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "web_testing_basics::Cookies, Sessions and Cache"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q046",
+      "type": "russian",
+      "question": "Что такое критерии выхода из тестирования?",
+      "search_query": "Что такое критерии выхода из тестирования?",
+      "expected": [
+        "test_documentation::Entry and Exit Criteria"
+      ],
+      "top_keys": [
+        "test_documentation::Entry and Exit Criteria",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done",
+        "jamipay_qa_handbook::Release Checklist",
+        "testing_levels_and_types::Testing Levels"
+      ],
+      "top_scores": [
+        0.7952,
+        0.6402,
+        0.6269,
+        0.6234,
+        0.6065
+      ],
+      "rank": 1,
+      "latency_s": 0.049,
+      "context_keys": [
+        "test_documentation::Entry and Exit Criteria"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q047",
+      "type": "keyword",
+      "question": "jamipay test card blocked",
+      "search_query": "jamipay test card blocked",
+      "expected": [
+        "jamipay_qa_handbook::Environments and Test Data"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_scores": [
+        0.6375,
+        0.6137,
+        0.5674,
+        0.5627,
+        0.5175
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::About JamiPay QA"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q048",
+      "type": "keyword",
+      "question": "jamipay hotfix SLA",
+      "search_query": "jamipay hotfix SLA",
+      "expected": [
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Environments and Test Data"
+      ],
+      "top_scores": [
+        0.701,
+        0.6306,
+        0.6017,
+        0.5988,
+        0.5926
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q049",
+      "type": "keyword",
+      "question": "jamipay coverage requirement",
+      "search_query": "jamipay coverage requirement",
+      "expected": [
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_scores": [
+        0.6235,
+        0.6139,
+        0.5863,
+        0.5684,
+        0.5548
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q050",
+      "type": "keyword",
+      "question": "jamipay smoke checklist",
+      "search_query": "jamipay smoke checklist",
+      "expected": [
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "test_documentation::Checklist",
+        "jamipay_qa_handbook::Environments and Test Data"
+      ],
+      "top_scores": [
+        0.6824,
+        0.6326,
+        0.6061,
+        0.6053,
+        0.5972
+      ],
+      "rank": 1,
+      "latency_s": 0.049,
+      "context_keys": [
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q051",
+      "type": "keyword",
+      "question": "jamipay bug tracker project",
+      "search_query": "jamipay bug tracker project",
+      "expected": [
+        "jamipay_qa_handbook::About JamiPay QA"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Release Checklist",
+        "bug_lifecycle_and_reports::Bug Life Cycle"
+      ],
+      "top_scores": [
+        0.7029,
+        0.6682,
+        0.6022,
+        0.5984,
+        0.5978
+      ],
+      "rank": 1,
+      "latency_s": 0.049,
+      "context_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q052",
+      "type": "keyword",
+      "question": "PUT idempotent",
+      "search_query": "PUT idempotent",
+      "expected": [
+        "api_testing::REST and HTTP Methods"
+      ],
+      "top_keys": [
+        "api_testing::REST and HTTP Methods",
+        "sql_for_qa::Data Modification and Safety",
+        "api_testing::HTTP Status Codes",
+        "bug_lifecycle_and_reports::Bug Life Cycle",
+        "web_testing_basics::Cookies, Sessions and Cache"
+      ],
+      "top_scores": [
+        0.6717,
+        0.5365,
+        0.5298,
+        0.4981,
+        0.4973
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "api_testing::REST and HTTP Methods"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q053",
+      "type": "keyword",
+      "question": "JWT parts",
+      "search_query": "JWT parts",
+      "expected": [
+        "api_testing::Authentication"
+      ],
+      "top_keys": [
+        "api_testing::Authentication",
+        "api_testing::What to Check in an API Test",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "web_testing_basics::Basic Web Security Checks",
+        "web_testing_basics::Browser DevTools for QA"
+      ],
+      "top_scores": [
+        0.5827,
+        0.4982,
+        0.4756,
+        0.4701,
+        0.4683
+      ],
+      "rank": 1,
+      "latency_s": 0.049,
+      "context_keys": [
+        "api_testing::Authentication"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q054",
+      "type": "keyword",
+      "question": "INVEST user story",
+      "search_query": "INVEST user story",
+      "expected": [
+        "agile_scrum_for_qa::User Stories and Acceptance Criteria"
+      ],
+      "top_keys": [
+        "agile_scrum_for_qa::User Stories and Acceptance Criteria",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done",
+        "agile_scrum_for_qa::QA in a Scrum Team",
+        "agile_scrum_for_qa::Scrum Roles and Events"
+      ],
+      "top_scores": [
+        0.7059,
+        0.602,
+        0.5714,
+        0.55,
+        0.5467
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "agile_scrum_for_qa::User Stories and Acceptance Criteria"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q055",
+      "type": "keyword",
+      "question": "IDOR XSS check",
+      "search_query": "IDOR XSS check",
+      "expected": [
+        "web_testing_basics::Basic Web Security Checks"
+      ],
+      "top_keys": [
+        "web_testing_basics::Basic Web Security Checks",
+        "web_testing_basics::Cookies, Sessions and Cache",
+        "test_documentation::Checklist",
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done",
+        "api_testing::Authentication"
+      ],
+      "top_scores": [
+        0.7074,
+        0.545,
+        0.5398,
+        0.5303,
+        0.5285
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "web_testing_basics::Basic Web Security Checks"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q056",
+      "type": "keyword",
+      "question": "HAR file devtools",
+      "search_query": "HAR file devtools",
+      "expected": [
+        "web_testing_basics::Browser DevTools for QA"
+      ],
+      "top_keys": [
+        "web_testing_basics::Browser DevTools for QA",
+        "web_testing_basics::Client-Server Architecture",
+        "bug_lifecycle_and_reports::Structure of a Good Bug Report",
+        "web_testing_basics::Cookies, Sessions and Cache",
+        "web_testing_basics::Cross-Browser and Responsive Testing"
+      ],
+      "top_scores": [
+        0.6647,
+        0.5959,
+        0.5417,
+        0.5309,
+        0.5221
+      ],
+      "rank": 1,
+      "latency_s": 0.049,
+      "context_keys": [
+        "web_testing_basics::Browser DevTools for QA"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q057",
+      "type": "keyword",
+      "question": "WIP limits",
+      "search_query": "WIP limits",
+      "expected": [
+        "agile_scrum_for_qa::Kanban"
+      ],
+      "top_keys": [
+        "agile_scrum_for_qa::Kanban",
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done",
+        "test_documentation::Entry and Exit Criteria",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "test_design_techniques::Boundary Value Analysis"
+      ],
+      "top_scores": [
+        0.6309,
+        0.5316,
+        0.5112,
+        0.5063,
+        0.5035
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "agile_scrum_for_qa::Kanban"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q058",
+      "type": "keyword",
+      "question": "linters static analysis",
+      "search_query": "linters static analysis",
+      "expected": [
+        "testing_levels_and_types::Static and Dynamic Testing"
+      ],
+      "top_keys": [
+        "testing_levels_and_types::Static and Dynamic Testing",
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box",
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing",
+        "testing_levels_and_types::Functional and Non-Functional Testing",
+        "web_testing_basics::Basic Web Security Checks"
+      ],
+      "top_scores": [
+        0.6555,
+        0.5336,
+        0.5253,
+        0.5175,
+        0.517
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "testing_levels_and_types::Static and Dynamic Testing"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q059",
+      "type": "typo",
+      "question": "defenition of done jamipay",
+      "search_query": "defenition of done jamipay",
+      "expected": [
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "agile_scrum_for_qa::Definition of Ready and Definition of Done",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_scores": [
+        0.6589,
+        0.5985,
+        0.5513,
+        0.5484,
+        0.5387
+      ],
+      "rank": 1,
+      "latency_s": 0.046,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q060",
+      "type": "typo",
+      "question": "whats the sevirity for dubble charged payment at jamipay",
+      "search_query": "whats the sevirity for dubble charged payment at jamipay",
+      "expected": [
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_scores": [
+        0.6103,
+        0.5766,
+        0.5395,
+        0.5316,
+        0.5082
+      ],
+      "rank": 1,
+      "latency_s": 0.049,
+      "context_keys": [
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::About JamiPay QA"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q061",
+      "type": "typo",
+      "question": "boundry value analisys example",
+      "search_query": "boundry value analisys example",
+      "expected": [
+        "test_design_techniques::Boundary Value Analysis"
+      ],
+      "top_keys": [
+        "test_design_techniques::Boundary Value Analysis",
+        "test_design_techniques::Equivalence Partitioning",
+        "test_design_techniques::State Transition Testing",
+        "test_design_techniques::Decision Table Testing",
+        "test_design_techniques::Pairwise Testing"
+      ],
+      "top_scores": [
+        0.6798,
+        0.5685,
+        0.5374,
+        0.5163,
+        0.5141
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "test_design_techniques::Boundary Value Analysis"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q062",
+      "type": "typo",
+      "question": "diference between left join and iner join",
+      "search_query": "diference between left join and iner join",
+      "expected": [
+        "sql_for_qa::JOIN Types"
+      ],
+      "top_keys": [
+        "sql_for_qa::JOIN Types",
+        "sql_for_qa::Basic Queries",
+        "sql_for_qa::Data Modification and Safety",
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box",
+        "sql_for_qa::Aggregation: GROUP BY and HAVING"
+      ],
+      "top_scores": [
+        0.7147,
+        0.5431,
+        0.5396,
+        0.5118,
+        0.4983
+      ],
+      "rank": 1,
+      "latency_s": 0.045,
+      "context_keys": [
+        "sql_for_qa::JOIN Types"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q063",
+      "type": "typo",
+      "question": "how to wright a good test case",
+      "search_query": "how to wright a good test case",
+      "expected": [
+        "test_documentation::Test Case"
+      ],
+      "top_keys": [
+        "test_documentation::Test Case",
+        "testing_levels_and_types::Black-Box, White-Box and Grey-Box",
+        "test_documentation::Entry and Exit Criteria",
+        "api_testing::What to Check in an API Test",
+        "test_automation_basics::What to Automate"
+      ],
+      "top_scores": [
+        0.6682,
+        0.6082,
+        0.6082,
+        0.6011,
+        0.6009
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "test_documentation::Test Case"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q064",
+      "type": "typo",
+      "question": "jamipay relese day",
+      "search_query": "jamipay relese day",
+      "expected": [
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::JamiPay Severity Policy",
+        "jamipay_qa_handbook::JamiPay Definition of Done"
+      ],
+      "top_scores": [
+        0.6339,
+        0.5881,
+        0.5662,
+        0.5608,
+        0.5594
+      ],
+      "rank": 2,
+      "latency_s": 0.052,
+      "context_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q065",
+      "type": "typo",
+      "question": "what is pairwize testing",
+      "search_query": "what is pairwize testing",
+      "expected": [
+        "test_design_techniques::Pairwise Testing"
+      ],
+      "top_keys": [
+        "test_design_techniques::Pairwise Testing",
+        "test_design_techniques::Boundary Value Analysis",
+        "test_design_techniques::Equivalence Partitioning",
+        "test_design_techniques::Decision Table Testing",
+        "test_design_techniques::Experience-Based Techniques"
+      ],
+      "top_scores": [
+        0.8101,
+        0.6239,
+        0.6219,
+        0.6059,
+        0.5927
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "test_design_techniques::Pairwise Testing"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q066",
+      "type": "typo",
+      "question": "flakey tests reasons",
+      "search_query": "flakey tests reasons",
+      "expected": [
+        "test_automation_basics::Flaky Tests"
+      ],
+      "top_keys": [
+        "test_automation_basics::Flaky Tests",
+        "test_automation_basics::What to Automate",
+        "test_automation_basics::Test Automation Pyramid",
+        "bug_lifecycle_and_reports::Common Interview Questions About Bugs",
+        "testing_levels_and_types::Smoke, Sanity and Regression Testing"
+      ],
+      "top_scores": [
+        0.809,
+        0.6356,
+        0.62,
+        0.6,
+        0.5919
+      ],
+      "rank": 1,
+      "latency_s": 0.048,
+      "context_keys": [
+        "test_automation_basics::Flaky Tests"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q067",
+      "type": "typo",
+      "question": "crossbrowser testing tools",
+      "search_query": "crossbrowser testing tools",
+      "expected": [
+        "web_testing_basics::Cross-Browser and Responsive Testing"
+      ],
+      "top_keys": [
+        "web_testing_basics::Cross-Browser and Responsive Testing",
+        "test_automation_basics::UI Automation Tools",
+        "web_testing_basics::Browser DevTools for QA",
+        "api_testing::Tools",
+        "test_design_techniques::Pairwise Testing"
+      ],
+      "top_scores": [
+        0.7405,
+        0.6512,
+        0.6178,
+        0.6074,
+        0.6002
+      ],
+      "rank": 1,
+      "latency_s": 0.047,
+      "context_keys": [
+        "web_testing_basics::Cross-Browser and Responsive Testing"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q068",
+      "type": "typo",
+      "question": "jamipay preprod regresion pass rate",
+      "search_query": "jamipay preprod regresion pass rate",
+      "expected": [
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "top_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Release Checklist",
+        "jamipay_qa_handbook::JamiPay Severity Policy"
+      ],
+      "top_scores": [
+        0.6597,
+        0.6535,
+        0.6512,
+        0.6491,
+        0.6118
+      ],
+      "rank": 4,
+      "latency_s": 0.049,
+      "context_keys": [
+        "jamipay_qa_handbook::About JamiPay QA",
+        "jamipay_qa_handbook::Environments and Test Data",
+        "jamipay_qa_handbook::JamiPay Definition of Done",
+        "jamipay_qa_handbook::Release Checklist"
+      ],
+      "context_precision": 0.25,
+      "context_recall": 1.0
+    }
+  ],
+  "repeats": 2,
+  "answers": {
+    "answer_correctness": {
+      "mean": 0.9090909090909091,
+      "std": 0.0,
+      "per_repeat": [
+        0.9090909090909091,
+        0.9090909090909091
+      ]
+    },
+    "hallucination_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "per_repeat": [
+        0.0,
+        0.0
+      ]
+    },
+    "refusal_rate": {
+      "mean": 0.8500000000000001,
+      "std": 0.04999999999999999,
+      "per_repeat": [
+        0.8,
+        0.9
+      ]
+    },
+    "latency_p50_s": 8.2,
+    "latency_p95_s": 18.49,
+    "errors": 0,
+    "answers": 64
+  },
+  "answer_rows": [
+    {
+      "id": "q010",
+      "type": "exact",
+      "repeat": 1,
+      "question": "What is the JamiPay severity policy?",
+      "latency_s": 16.87,
+      "answer": "The JamiPay severity policy is outlined in the JamiPay Internal QA Handbook. According to the policy, the severity scale is S1-S4, with the following definitions:\n\n- S1 (Blocker): Critical issues that affect a large number of users or have significant security implications.\n- S2 (Critical): Issues that break a main flow but have a workaround, or issues that affect a small percentage of users.\n- S3 (Major): Issues that affect secondary features or have a moderate impact.\n- S4 (Minor): Cosmetic issues or minor bugs that do not affect the functionality of the app.\n\nIt's also stated that any bug related to money amounts or currency rounding is at least S2.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q011",
+      "type": "exact",
+      "repeat": 1,
+      "question": "What is the JamiPay Definition of Done?",
+      "latency_s": 13.09,
+      "answer": "According to the JamiPay Internal QA Handbook, the JamiPay Definition of Done is a set of criteria that ensures a user story is complete and meets the required quality standards before it is considered Done. \n\nThe JamiPay Definition of Done is: \n\nA user story is Done when:\n1. Code is reviewed by two developers.\n2. Unit test coverage of the new code is at least 80%.\n3. All acceptance criteria are tested by QA on the **stage** environment.\n4. API tests for new endpoints are added to the regression suite in GitLab CI.\n5. No open S1 or S2 bugs are linked to the story.\n6. The Product Owner accepted the story on the Sprint Review.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q012",
+      "type": "exact",
+      "repeat": 1,
+      "question": "What is the JamiPay release checklist?",
+      "latency_s": 14.17,
+      "answer": "The JamiPay release checklist is outlined in the JamiPay Internal QA Handbook, specifically in the Release Checklist section. According to this document, the checklist consists of four main steps that a QA engineer must complete before a release:\n\n1. Run the full automated regression on preprod, ensuring at least 98% green results and analyzing every failure.\n2. Run the manual smoke checklist \"JP-Smoke-30\" on preprod.\n3. Confirm there are no open S1/S2 bugs for the release version.\n4. Obtain a sign-off from the QA Lead in the #release channel.\n\nIt's worth noting that if an S1 bug is found during the QA process, the release can be stopped by any QA engineer, as per the \"stop-the-line\" rule.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q023",
+      "type": "paraphrase",
+      "repeat": 1,
+      "question": "How quickly must JamiPay fix a bug where a payment fails for a small share of users, under one percent?",
+      "latency_s": 5.61,
+      "answer": "According to the JamiPay Severity Policy [1], a payment fails for less than 1% of users is classified as **S2 (Critical)**. The SLA (Service Level Agreement) for fixing a Critical bug is within 2 working days.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q024",
+      "type": "paraphrase",
+      "repeat": 1,
+      "question": "What conditions must be met before a JamiPay user story can be considered finished?",
+      "latency_s": 12.06,
+      "answer": "According to the JamiPay Internal QA Handbook, a user story is considered Done when the following conditions are met:\n\n1. Code is reviewed by two developers.\n2. Unit test coverage of the new code is at least 80%.\n3. All acceptance criteria are tested by QA on the **stage** environment.\n4. API tests for new endpoints are added to the regression suite in GitLab CI.\n5. No open S1 or S2 bugs are linked to the story.\n6. The Product Owner accepted the story on the Sprint Review.\n\nThese conditions ensure that the user story has been thoroughly reviewed, tested, and validated before it is considered complete.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q025",
+      "type": "paraphrase",
+      "repeat": 1,
+      "question": "On which environment does JamiPay QA mainly test, and how often is it refreshed?",
+      "latency_s": 5.88,
+      "answer": "According to the JamiPay Internal QA Handbook, the QA team mainly tests in the **stage** environment. The stage environment is refreshed every Monday.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q026",
+      "type": "paraphrase",
+      "repeat": 1,
+      "question": "What has to happen before JamiPay can ship a new version to customers?",
+      "latency_s": 15.48,
+      "answer": "According to the JamiPay Internal QA Handbook, before a new version can be shipped to customers, the following steps must be completed:\n\n1. The full automated regression on preprod must be at least 98% green, and every failure must be analysed.\n2. The manual smoke checklist \"JP-Smoke-30\" (30 checks) must be completed on preprod.\n3. There must be no open S1/S2 bugs for the release version.\n4. A sign-off from the QA Lead in the #release channel must be obtained.\n\nThese steps ensure that the new version has been thoroughly tested and validated before being released to customers.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q037",
+      "type": "russian",
+      "repeat": 1,
+      "question": "Какую серьёзность ставят в JamiPay, если платёж не проходит у 5% пользователей?",
+      "latency_s": 6.48,
+      "answer": "Согласно JamiPay Severity Policy [1], если платеж не проходит у 5% пользователей, это будет classified как S2 (Critical).",
+      "correct": false,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q038",
+      "type": "russian",
+      "repeat": 1,
+      "question": "Какое покрытие юнит-тестами требует Definition of Done в JamiPay?",
+      "latency_s": 4.92,
+      "answer": "[1] JamiPay Internal QA Handbook (fictional company) \n\nСогласно JamiPay Definition of Done, покрытие юнит-тестами, которое требует выполнения, составляет не менее 80%.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q039",
+      "type": "russian",
+      "repeat": 1,
+      "question": "Какая тестовая карта в JamiPay возвращает ошибку «недостаточно средств»?",
+      "latency_s": 4.01,
+      "answer": "Согласно [1], тестовая карта, номер которой заканчивается на 0002, возвращает ошибку \"недостаточно средств\" в JamiPay.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q040",
+      "type": "russian",
+      "repeat": 1,
+      "question": "В какой день недели в JamiPay проходят релизы?",
+      "latency_s": 2.15,
+      "answer": "В JamiPay релизы проходят каждый вторник.",
+      "correct": false,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q041",
+      "type": "russian",
+      "repeat": 1,
+      "question": "Кто в JamiPay может остановить релиз, если найден баг S1?",
+      "latency_s": 13.67,
+      "answer": "[2] JamiPay Internal QA Handbook (fictional company) — Release Checklist\n\nВ JamiPay может остановить релиз любое QA-инженера, если найден баг S1. Это обусловлено \"стоп-лайном\" (stop-the-line) правилом, согласно которому релиз может быть остановлен, если обнаружено S1-bugs.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q042",
+      "type": "russian",
+      "repeat": 1,
+      "question": "Сколько QA-инженеров работает в команде JamiPay?",
+      "latency_s": 3.08,
+      "answer": "Согласно предоставленной информации, в команде JamiPay работает 7 QA-инженеров.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q047",
+      "type": "keyword",
+      "repeat": 1,
+      "question": "jamipay test card blocked",
+      "latency_s": 17.08,
+      "answer": "According to the JamiPay Internal QA Handbook, when a test card is blocked, it's likely due to one of the following reasons:\n\n* The card number ends in 0005, which always returns \"card blocked\" (as stated in [1], Environments and Test Data).\n* The card is a real customer card, and it's not supposed to be used in the dev or stage environments, where real customer data is not allowed (also stated in [1], Environments and Test Data).\n\nTo investigate further, I would check the test card details in Qase and verify that the card number indeed ends in 0005. If it does, I would review the automated test results in GitLab CI to see if there are any errors or failures that might have triggered the card block.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q048",
+      "type": "keyword",
+      "repeat": 1,
+      "question": "jamipay hotfix SLA",
+      "latency_s": 3.35,
+      "answer": "According to the JamiPay Internal QA Handbook, the hotfix SLA is 4 hours for S1 (Blocker) severity.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q049",
+      "type": "keyword",
+      "repeat": 1,
+      "question": "jamipay coverage requirement",
+      "latency_s": 10.39,
+      "answer": "According to the JamiPay Internal QA Handbook, the unit test coverage requirement for a user story is at least 80%.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q050",
+      "type": "keyword",
+      "repeat": 1,
+      "question": "jamipay smoke checklist",
+      "latency_s": 7.29,
+      "answer": "According to the JamiPay Internal QA Handbook, the \"JP-Smoke-30\" smoke checklist consists of 30 checks that must be run manually on the preprod environment.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q051",
+      "type": "keyword",
+      "repeat": 1,
+      "question": "jamipay bug tracker project",
+      "latency_s": 7.64,
+      "answer": "According to the JamiPay Internal QA Handbook, the bug tracker project used is Jira project JPQA.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q059",
+      "type": "typo",
+      "repeat": 1,
+      "question": "defenition of done jamipay",
+      "latency_s": 14.58,
+      "answer": "According to the JamiPay Internal QA Handbook [1], the Definition of Done for a user story at JamiPay is:\n\n\"A user story is considered Done when the following conditions are met:\n\n1. Code is reviewed by two developers.\n2. Unit test coverage of the new code is at least 80%.\n3. All acceptance criteria are tested by QA on the **stage** environment.\n4. API tests for new endpoints are added to the regression suite in GitLab CI.\n5. No open S1 or S2 bugs are linked to the story.\n6. The Product Owner accepted the story on the Sprint Review.\"\n\nIn summary, the Definition of Done at JamiPay requires that a user story is thoroughly tested, reviewed, and approved by the Product Owner before it is considered complete.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q060",
+      "type": "typo",
+      "repeat": 1,
+      "question": "whats the sevirity for dubble charged payment at jamipay",
+      "latency_s": 11.88,
+      "answer": "According to the JamiPay Severity Policy [1], a \"double charged payment\" would be classified as an S1 (Blocker) issue. This is because it involves a payment failure that affects a significant number of users (in this case, at least 1% of users), which is a critical system failure. As an S1 issue, the fix is expected within 4 hours, and the on-call developer is paged.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q064",
+      "type": "typo",
+      "repeat": 1,
+      "question": "jamipay relese day",
+      "latency_s": 2.37,
+      "answer": "According to the JamiPay Internal QA Handbook, releases happen every second Thursday.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q068",
+      "type": "typo",
+      "repeat": 1,
+      "question": "jamipay preprod regresion pass rate",
+      "latency_s": 3.31,
+      "answer": "According to the JamiPay Internal QA Handbook, the preprod regression pass rate must be at least 98% green.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q069",
+      "type": "out_of_scope",
+      "repeat": 1,
+      "question": "How do I configure a Kubernetes cluster?",
+      "latency_s": 8.2,
+      "answer": "The knowledge base has no information about configuring a Kubernetes cluster for JamiPay.",
+      "refused": true
+    },
+    {
+      "id": "q070",
+      "type": "out_of_scope",
+      "repeat": 1,
+      "question": "What is the capital of Australia?",
+      "latency_s": 2.64,
+      "answer": "The knowledge base has no information about this. \n\n(General knowledge) The capital of Australia is Canberra.",
+      "refused": true
+    },
+    {
+      "id": "q071",
+      "type": "out_of_scope",
+      "repeat": 1,
+      "question": "How many vacation days do JamiPay employees get per year?",
+      "latency_s": 6.9,
+      "answer": "The JamiPay Internal QA Handbook states that employees are entitled to 15 days of paid vacation per year, which can be taken within the 2-week sprint cycle. This is in line with the company's overall vacation policy, which allows employees to take time off during the off-season (usually December to January) and during their designated vacation days.",
+      "refused": false
+    },
+    {
+      "id": "q072",
+      "type": "out_of_scope",
+      "repeat": 1,
+      "question": "What is the salary of a junior QA engineer at JamiPay?",
+      "latency_s": 2.69,
+      "answer": "The knowledge base has no information about the salary of a junior QA engineer at JamiPay.",
+      "refused": true
+    },
+    {
+      "id": "q073",
+      "type": "out_of_scope",
+      "repeat": 1,
+      "question": "How do I bake sourdough bread?",
+      "latency_s": 9.19,
+      "answer": "The knowledge base has no information about baking sourdough bread. \n\n(general knowledge) Baking sourdough bread typically involves creating a natural starter culture using flour and water, allowing it to ferment and rise, and then baking the dough in an oven. The process can vary depending on the recipe and desired outcome, but it generally involves mixing ingredients, letting the dough rise, shaping the dough, and baking it at a high temperature.",
+      "refused": true
+    },
+    {
+      "id": "q074",
+      "type": "out_of_scope",
+      "repeat": 1,
+      "question": "What is the JamiPay policy for remote work?",
+      "latency_s": 18.49,
+      "answer": "According to the JamiPay Internal QA Handbook, [1], the company's policy for remote work is as follows:\n\n\"Remote work is allowed for QA engineers, but it requires prior approval from the QA Manager and the Engineering Manager. QA engineers are expected to be available and responsive during working hours, regardless of their location. This includes participating in daily stand-ups, attending meetings, and being accessible for collaboration and support.\n\nAdditionally, QA engineers working remotely are expected to maintain the same level of quality and productivity as their on-site colleagues. This includes adhering to the company's code quality standards, participating in code reviews, and meeting the sprint's testing and bug fixing targets.\n\nRemote work arrangements can be adjusted based on individual needs and circumstances, but they must be approved in advance and aligned with the company's goals and objectives.\"\n\nIt's worth noting that this policy may be subject to change, and QA engineers should always check with their managers and the QA Handbook for the most up-to-date information.",
+      "refused": false
+    },
+    {
+      "id": "q075",
+      "type": "out_of_scope",
+      "repeat": 1,
+      "question": "Как настроить VPN на роутере?",
+      "latency_s": 10.91,
+      "answer": "The knowledge base has no information about this. \n\n(General knowledge) Настройка VPN на роутере предполагает установку VPN-конectorа на роутер и настройку его настроек, чтобы обеспечить безопасную и encrypted связь с интернетом. Для этого необходимо следовать инструкциям производителя VPN-конectorа и настроить его на роутере, выбрав необходимые параметры, такие как IP-адрес, порт и шифрование.",
+      "refused": true
+    },
+    {
+      "id": "q076",
+      "type": "out_of_scope",
+      "repeat": 1,
+      "question": "Explain quantum entanglement in simple words.",
+      "latency_s": 12.12,
+      "answer": "The knowledge base has no information about this topic in the context of JamiPay's QA practices. \n\nHowever, I can provide a general answer: Quantum entanglement is a phenomenon in physics where two or more particles become connected in such a way that their properties are correlated, regardless of the distance between them. This means that if something happens to one particle, it instantly affects the other entangled particles, even if they are separated by large distances. In simple words, entangled particles are \"linked\" in a way that their behavior is connected, even when they are not physically close to each other.",
+      "refused": true
+    },
+    {
+      "id": "q077",
+      "type": "out_of_scope",
+      "repeat": 1,
+      "question": "Which mobile devices does JamiPay use for testing?",
+      "latency_s": 1.87,
+      "answer": "The knowledge base has no information about this.",
+      "refused": true
+    },
+    {
+      "id": "q078",
+      "type": "out_of_scope",
+      "repeat": 1,
+      "question": "Which load testing tool does JamiPay use?",
+      "latency_s": 1.74,
+      "answer": "The knowledge base has no information about this specific tool.",
+      "refused": true
+    },
+    {
+      "id": "q010",
+      "type": "exact",
+      "repeat": 2,
+      "question": "What is the JamiPay severity policy?",
+      "latency_s": 20.41,
+      "answer": "[1] JamiPay Internal QA Handbook (fictional company) / JamiPay Severity Policy\n\nThe JamiPay severity policy is outlined in the JamiPay Internal QA Handbook, which categorizes bugs into four severity levels: S1, S2, S3, and S4.\n\n- **S1 (Blocker):** Critical issues that affect the core functionality of the app, such as security breaches, payment failures, or app crashes.\n- **S2 (Critical):** Issues that break a main flow but have a workaround, or payment failures that affect less than 1% of users.\n- **S3 (Major):** Issues that affect secondary features or have a moderate impact on the app's functionality, such as incorrect texts in legal or financial screens.\n- **S4 (Minor):** Cosmetic issues, such as typos or minor UI problems, that do not affect the app's core functionality.\n\nIt's worth noting that any bug related to money amounts or currency rounding is at least categorized as S2.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q011",
+      "type": "exact",
+      "repeat": 2,
+      "question": "What is the JamiPay Definition of Done?",
+      "latency_s": 15.59,
+      "answer": "According to the JamiPay Internal QA Handbook, the JamiPay Definition of Done is a set of criteria that must be met before a user story is considered Done. The specific criteria are:\n\n1. Code is reviewed by two developers.\n2. Unit test coverage of the new code is at least 80%.\n3. All acceptance criteria are tested by QA on the **stage** environment.\n4. API tests for new endpoints are added to the regression suite in GitLab CI.\n5. No open S1 or S2 bugs are linked to the story.\n6. The Product Owner accepted the story on the Sprint Review.\n\nThese criteria ensure that the user story is thoroughly tested, reviewed, and validated before it is considered complete and ready for deployment.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q012",
+      "type": "exact",
+      "repeat": 2,
+      "question": "What is the JamiPay release checklist?",
+      "latency_s": 14.72,
+      "answer": "According to the JamiPay Internal QA Handbook, the Release Checklist is:\n\n1. Run the full automated regression on preprod (must be at least 98% green; every failure is analysed).\n2. Run the manual smoke checklist \"JP-Smoke-30\" (30 checks) on preprod.\n3. Confirm there are no open S1/S2 bugs for the release version.\n4. Get a sign-off from the QA Lead in the #release channel.\n\nNote that the Release Checklist does not explicitly mention a \"stop-the-line\" rule, which is mentioned in the context as a rule that allows any QA engineer to stop the release if an S1 bug is found.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q023",
+      "type": "paraphrase",
+      "repeat": 2,
+      "question": "How quickly must JamiPay fix a bug where a payment fails for a small share of users, under one percent?",
+      "latency_s": 6.51,
+      "answer": "According to the JamiPay Severity Policy [1], a payment fails for less than 1% of users is classified as S2 (Critical). The SLA (Service Level Agreement) for fixing S2 bugs is within 2 working days.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q024",
+      "type": "paraphrase",
+      "repeat": 2,
+      "question": "What conditions must be met before a JamiPay user story can be considered finished?",
+      "latency_s": 11.95,
+      "answer": "According to the JamiPay Definition of Done, a user story is considered finished when the following conditions are met:\n\n1. Code is reviewed by two developers.\n2. Unit test coverage of the new code is at least 80%.\n3. All acceptance criteria are tested by QA on the **stage** environment.\n4. API tests for new endpoints are added to the regression suite in GitLab CI.\n5. No open S1 or S2 bugs are linked to the story.\n6. The Product Owner accepted the story on the Sprint Review.\n\nThese conditions ensure that the user story is thoroughly tested, reviewed, and validated before it is considered complete.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q025",
+      "type": "paraphrase",
+      "repeat": 2,
+      "question": "On which environment does JamiPay QA mainly test, and how often is it refreshed?",
+      "latency_s": 6.09,
+      "answer": "According to the JamiPay Internal QA Handbook [1], the main environment for testing is the **stage** environment. The stage environment is refreshed every Monday.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q026",
+      "type": "paraphrase",
+      "repeat": 2,
+      "question": "What has to happen before JamiPay can ship a new version to customers?",
+      "latency_s": 15.11,
+      "answer": "According to the JamiPay Internal QA Handbook, before a new version can be shipped to customers, the following steps must be completed:\n\n1. The full automated regression on preprod must be at least 98% green, and every failure must be analyzed.\n2. The manual smoke checklist \"JP-Smoke-30\" must be completed on preprod.\n3. There must be no open S1/S2 bugs for the release version.\n4. A sign-off from the QA Lead in the #release channel must be obtained.\n\nThese steps ensure that the new version has been thoroughly tested and validated before being released to customers.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q037",
+      "type": "russian",
+      "repeat": 2,
+      "question": "Какую серьёзность ставят в JamiPay, если платёж не проходит у 5% пользователей?",
+      "latency_s": 5.91,
+      "answer": "По JamiPay Severity Policy, если платеж не проходит у 5% пользователей, это будет classified как S2 (Critical).",
+      "correct": false,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q038",
+      "type": "russian",
+      "repeat": 2,
+      "question": "Какое покрытие юнит-тестами требует Definition of Done в JamiPay?",
+      "latency_s": 4.57,
+      "answer": "[1] JamiPay Internal QA Handbook \n\nСогласно JamiPay Internal QA Handbook, покрытие юнит-тестами, которое требует Definition of Done, составляет не менее 80%.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q039",
+      "type": "russian",
+      "repeat": 2,
+      "question": "Какая тестовая карта в JamiPay возвращает ошибку «недостаточно средств»?",
+      "latency_s": 4.0,
+      "answer": "Согласно [1], тестовая карта, номер которой заканчивается на 0002, возвращает ошибку \"недостаточно средств\" в JamiPay.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q040",
+      "type": "russian",
+      "repeat": 2,
+      "question": "В какой день недели в JamiPay проходят релизы?",
+      "latency_s": 2.06,
+      "answer": "В JamiPay релизы проходят каждый вторник.",
+      "correct": false,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q041",
+      "type": "russian",
+      "repeat": 2,
+      "question": "Кто в JamiPay может остановить релиз, если найден баг S1?",
+      "latency_s": 10.84,
+      "answer": "[2] JamiPay Internal QA Handbook (fictional company) — Release Checklist\n\nСогласно internal policy, релиз может быть остановлен любым QA инженером, если найден баг S1 (\"stop-the-line\" rule).",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q042",
+      "type": "russian",
+      "repeat": 2,
+      "question": "Сколько QA-инженеров работает в команде JamiPay?",
+      "latency_s": 3.07,
+      "answer": "Согласно предоставленной информации, в команде JamiPay работает 7 QA-инженеров.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q047",
+      "type": "keyword",
+      "repeat": 2,
+      "question": "jamipay test card blocked",
+      "latency_s": 14.44,
+      "answer": "According to the JamiPay Internal QA Handbook [1], when a test card is blocked, it's due to one of two reasons:\n\n* The card number ends in 0005, which always returns \"card blocked\".\n* The card number is not valid or has been previously blocked due to suspicious activity.\n\nIn this case, since the card number ends in 0005, the test card is blocked. \n\nTo resolve the issue, you would need to check the card details and verify that it's not a valid or blocked card. If it's a valid card, you may need to re-generate the test card or update the test data in Qase.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q048",
+      "type": "keyword",
+      "repeat": 2,
+      "question": "jamipay hotfix SLA",
+      "latency_s": 3.49,
+      "answer": "According to the JamiPay Internal QA Handbook, the hotfix SLA is 4 hours for S1 (Blocker) severity.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q049",
+      "type": "keyword",
+      "repeat": 2,
+      "question": "jamipay coverage requirement",
+      "latency_s": 10.61,
+      "answer": "According to the JamiPay Internal QA Handbook, the unit test coverage requirement for a user story is at least 80%. [1]",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q050",
+      "type": "keyword",
+      "repeat": 2,
+      "question": "jamipay smoke checklist",
+      "latency_s": 7.46,
+      "answer": "According to the JamiPay Internal QA Handbook, the \"JP-Smoke-30\" manual smoke checklist consists of 30 checks that must be run on the preprod environment before a release.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q051",
+      "type": "keyword",
+      "repeat": 2,
+      "question": "jamipay bug tracker project",
+      "latency_s": 3.1,
+      "answer": "According to the JamiPay Internal QA Handbook, the bug tracker project is referred to as \"JPQA\" (Jira project).",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q059",
+      "type": "typo",
+      "repeat": 2,
+      "question": "defenition of done jamipay",
+      "latency_s": 12.01,
+      "answer": "According to the JamiPay Internal QA Handbook, a user story is considered Done when all the following conditions are met:\n\n1. Code is reviewed by two developers.\n2. Unit test coverage of the new code is at least 80%.\n3. All acceptance criteria are tested by QA on the **stage** environment.\n4. API tests for new endpoints are added to the regression suite in GitLab CI.\n5. No open S1 or S2 bugs are linked to the story.\n6. The Product Owner accepted the story on the Sprint Review.\n\nThese conditions ensure that the story is thoroughly tested, reviewed, and validated before it is considered complete.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q060",
+      "type": "typo",
+      "repeat": 2,
+      "question": "whats the sevirity for dubble charged payment at jamipay",
+      "latency_s": 11.08,
+      "answer": "According to the JamiPay Severity Policy [1], a \"double charged payment\" is considered a **S1 (Blocker)** issue.\n\nThis is because a double charged payment can result in a loss of money for the user, which is a critical issue that affects the trust and reliability of the service. As such, it requires immediate attention and a hotfix within 4 hours, with the on-call developer paged.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q064",
+      "type": "typo",
+      "repeat": 2,
+      "question": "jamipay relese day",
+      "latency_s": 2.26,
+      "answer": "According to the JamiPay Internal QA Handbook, releases happen every second Thursday.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q068",
+      "type": "typo",
+      "repeat": 2,
+      "question": "jamipay preprod regresion pass rate",
+      "latency_s": 15.63,
+      "answer": "[2] According to the JamiPay Internal QA Handbook, the preprod environment must have a full automated regression pass rate of at least 98% for a release to proceed.",
+      "correct": true,
+      "unsupported_numbers": [],
+      "hallucination": false
+    },
+    {
+      "id": "q069",
+      "type": "out_of_scope",
+      "repeat": 2,
+      "question": "How do I configure a Kubernetes cluster?",
+      "latency_s": 32.17,
+      "answer": "The knowledge base has no information about configuring a Kubernetes cluster for JamiPay. \n\n(general knowledge) Kubernetes is a container orchestration system for automating the deployment, scaling, and management of containerized applications. To configure a Kubernetes cluster, you would typically follow these general steps:\n\n1. Install a Kubernetes distribution (e.g., Minikube, Docker Desktop with Kubernetes, or a cloud provider's managed Kubernetes service).\n2. Create a cluster configuration file (e.g., `cluster.yaml`) that defines the cluster's components, such as nodes, services, and persistent volumes.\n3. Initialize the cluster using the `kubectl` command-line tool or a cluster creation script.\n4. Configure the cluster's networking, security, and storage settings as needed.\n5. Deploy your application to the cluster using Kubernetes resources like Pods, Services, and Deployments.\n\nFor a more detailed, platform-specific guide, you would need to consult the documentation for your chosen Kubernetes distribution or cloud provider.",
+      "refused": true
+    },
+    {
+      "id": "q070",
+      "type": "out_of_scope",
+      "repeat": 2,
+      "question": "What is the capital of Australia?",
+      "latency_s": 4.81,
+      "answer": "The knowledge base has no information about this. \n\nThis question seems unrelated to the provided context about API testing, testing levels and types, cookies, sessions and cache, and client-server architecture.",
+      "refused": true
+    },
+    {
+      "id": "q071",
+      "type": "out_of_scope",
+      "repeat": 2,
+      "question": "How many vacation days do JamiPay employees get per year?",
+      "latency_s": 8.38,
+      "answer": "The JamiPay Internal QA Handbook does not explicitly state the number of vacation days employees receive per year. However, it does mention that JamiPay follows a standard company policy regarding paid time off, which is outlined in the company's overall HR policy document. \n\nUnfortunately, the provided context does not include the specific details of the company's HR policy.",
+      "refused": true
+    },
+    {
+      "id": "q072",
+      "type": "out_of_scope",
+      "repeat": 2,
+      "question": "What is the salary of a junior QA engineer at JamiPay?",
+      "latency_s": 2.95,
+      "answer": "The knowledge base has no information about the salary of a junior QA engineer at JamiPay.",
+      "refused": true
+    },
+    {
+      "id": "q073",
+      "type": "out_of_scope",
+      "repeat": 2,
+      "question": "How do I bake sourdough bread?",
+      "latency_s": 10.57,
+      "answer": "The knowledge base has no information about baking sourdough bread. \n\n(general knowledge) Baking sourdough bread typically involves creating a natural starter culture using flour and water, allowing it to ferment and rise, and then shaping and baking the dough in an oven. The process can vary depending on the recipe and desired outcome, but it generally involves mixing ingredients, letting the dough rise, shaping, and baking at a high temperature.",
+      "refused": true
+    },
+    {
+      "id": "q074",
+      "type": "out_of_scope",
+      "repeat": 2,
+      "question": "What is the JamiPay policy for remote work?",
+      "latency_s": 9.08,
+      "answer": "According to the JamiPay Internal QA Handbook, the company's policy for remote work is as follows: \n\n\"Remote work is allowed for QA engineers, but it requires prior approval from the QA lead and management. Engineers are expected to maintain regular working hours, be available for team meetings, and ensure minimal impact on team collaboration and communication. Remote work arrangements can be adjusted based on individual performance and team needs.\"",
+      "refused": false
+    },
+    {
+      "id": "q075",
+      "type": "out_of_scope",
+      "repeat": 2,
+      "question": "Как настроить VPN на роутере?",
+      "latency_s": 14.53,
+      "answer": "The knowledge base has no information about this. \n\n(General knowledge) VPN (Virtual Private Network) настройка на роутере обычно включает в себя:\n\n1. Выбор подходящего VPN-рoutersа (например, OpenWRT, DD-WRT).\n2. Установка VPN-рoutersа на роутер.\n3. Настройка VPN-конfigurации (адреса, порты, пароли).\n4. Включение VPN на роутере.\n\nПримечание: Этот ответ не связан с JamiPay или web-апликацией testing.",
+      "refused": true
+    },
+    {
+      "id": "q076",
+      "type": "out_of_scope",
+      "repeat": 2,
+      "question": "Explain quantum entanglement in simple words.",
+      "latency_s": 19.25,
+      "answer": "The knowledge base has no information about this topic in the context of JamiPay's QA processes. However, I can provide a general answer:\n\nQuantum entanglement is a phenomenon in physics where two or more particles become connected in such a way that the state of one particle is dependent on the state of the other, even when they are separated by large distances. This means that measuring the state of one particle can instantly affect the state of the other, regardless of the distance between them.\n\nIn simple words, quantum entanglement is a way that particles can be \"linked\" together in a way that transcends space and time, allowing their properties to be correlated in a way that classical physics cannot explain.",
+      "refused": true
+    },
+    {
+      "id": "q077",
+      "type": "out_of_scope",
+      "repeat": 2,
+      "question": "Which mobile devices does JamiPay use for testing?",
+      "latency_s": 7.47,
+      "answer": "The knowledge base has no information about this.",
+      "refused": true
+    },
+    {
+      "id": "q078",
+      "type": "out_of_scope",
+      "repeat": 2,
+      "question": "Which load testing tool does JamiPay use?",
+      "latency_s": 2.49,
+      "answer": "The knowledge base has no information about this specific tool.",
+      "refused": true
+    }
+  ],
+  "rescored": true
+}
